@@ -30,6 +30,11 @@ a TeX distribution that includes latexmk:
 editor menus. A `.tex` file also shows two plugin toolbar buttons: Build PDF, which opens the PDF in
 Winc when the build succeeds, and Watch and Rebuild.
 
+**Show in PDF.** The editor menu of a `.tex` file also has Show in PDF, which scrolls the open PDF
+to the right-clicked line using the SyncTeX data that the builds write next to the PDF. It runs
+Winc's `latexShowInPdf` command (Ctrl+Alt+J, ⌥⌘J on macOS) and appears only in Winc builds that have
+that command. Double-click in the PDF to go back to the source.
+
 **Watching.** Watch and Rebuild does not start a separate PDF viewer. Open the PDF in Winc, for
 example with Build PDF. Winc reloads an open PDF when the file changes, so the preview follows each
 rebuild.

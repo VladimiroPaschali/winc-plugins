@@ -16,6 +16,7 @@
   "button.watch": "监视并重新编译",
 
   "menu.buildPdf": "编译 PDF",
+  "menu.showInPdf": "在 PDF 中显示",
   "menu.watch": "监视并重新编译",
   "menu.clean": "清理辅助文件"
 }

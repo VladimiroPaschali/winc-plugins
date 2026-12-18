@@ -16,6 +16,7 @@
   "button.watch": "Watch and Rebuild",
 
   "menu.buildPdf": "Build PDF",
+  "menu.showInPdf": "Show in PDF",
   "menu.watch": "Watch and Rebuild",
   "menu.clean": "Clean Auxiliary Files"
 }

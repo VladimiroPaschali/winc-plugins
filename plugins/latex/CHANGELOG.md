@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- Show in PDF in the editor menu of `.tex` files: scrolls the PDF to the right-clicked line with
+  SyncTeX. It runs Winc's `latexShowInPdf` command, so it needs a Winc build that has it.
+
 ## 1.1.1
 
 - Adopt the versioned plugin manifest and repository layout.
